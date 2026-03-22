@@ -1,4 +1,4 @@
-package com.cognizant.clinicflow;
+package com.clinicflow;
 
 import org.springframework.boot.SpringApplication;
 

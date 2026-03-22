@@ -1,4 +1,4 @@
-package com.cognizant.clinicflow;
+package com.clinicflow;
 
 import org.springframework.boot.test.context.TestConfiguration;
 import org.springframework.boot.testcontainers.service.connection.ServiceConnection;
