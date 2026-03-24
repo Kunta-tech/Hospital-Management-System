@@ -138,6 +138,15 @@
 					</excludes>
 				</configuration>
 			</plugin>
+			<plugin>
+				<groupId>org.codehaus.mojo</groupId>
+				<artifactId>exec-maven-plugin</artifactId>
+				<version>3.6.3</version>
+				<configuration>
+					<!-- Fully qualified class with main() -->
+					<mainClass>com.clinicflow.ClinicflowApplication</mainClass>
+				</configuration>
+			</plugin>
 		</plugins>
 	</build>
 
