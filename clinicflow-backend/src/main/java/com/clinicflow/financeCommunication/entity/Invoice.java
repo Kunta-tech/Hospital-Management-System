@@ -1,5 +1,5 @@
 package com.clinicflow.entity;
-import lamok.Data;
+import lombok.Data;
 @Data
 public class Invoice {
     private String id;

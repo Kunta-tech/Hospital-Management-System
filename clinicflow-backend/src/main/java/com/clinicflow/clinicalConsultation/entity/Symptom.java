@@ -1,22 +1,16 @@
 package com.clinicflow.entity;
-import lambok.Data;
+import lombok.Data;
 
 @Data
-public class LabResult {
+public class Symptom {
     private Long id;
-    private String testName;
-    private String resultValue;
-    private String unit;
-    private String referenceRange;
-    private String comments;
-    public LabResult() {
+    private String name;
+    private String description;
+    public Symptom() {
     }
-    public LabResult(Long id, String testName, String resultValue, String unit, String referenceRange, String comments) {
+    public Symptom(Long id, String name, String description) {
         this.id = id;
-        this.testName = testName;
-        this.resultValue = resultValue;
-        this.unit = unit;
-        this.referenceRange = referenceRange;
-        this.comments = comments;
+        this.name = name;
+        this.description = description;
     }
 }

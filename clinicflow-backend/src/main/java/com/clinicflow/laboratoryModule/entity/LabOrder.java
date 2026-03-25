@@ -1,15 +1,15 @@
 package com.clinicflow.entity;
-import lambok.Data;
+import lombok.Data;
 @Data
-public class Diagnosis {
+public class LabOrder {
     private Long id;
-    private String diagnosis;
-
-    public Diagnosis() {
+    private String testName;
+    private String description;
+    public LabOrder() {
     }
-
-    public Diagnosis(Long id, String diagnosis) {
+    public LabOrder(Long id, String testName, String description) {
         this.id = id;
-        this.diagnosis = diagnosis;
+        this.testName = testName;
+        this.description = description;
     }
 }

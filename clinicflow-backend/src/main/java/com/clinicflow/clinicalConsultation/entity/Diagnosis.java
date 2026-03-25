@@ -1,5 +1,5 @@
 package com.clinicflow.entity;
-import lambok.Data;
+import lombok.Data;
 @Data
 public class Diagnosis {
     private Long id;

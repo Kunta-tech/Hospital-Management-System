@@ -11,7 +11,7 @@ public class DispenseRecord{
     public DispenseRecord() {
     }
 
-    public DispenseRecord(Long id, String medication, Integer quantity, String date) {
+    public DispenseRecord(Long id, String medication, Integer quantity, Date date) {
         this.id = id;
         this.medication = medication;
         this.quantity = quantity;

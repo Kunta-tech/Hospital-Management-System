@@ -1,6 +1,6 @@
 package com.clinicflow.entity;
 
-import lambok.Data;
+import lombok.Data;
 @Data
 public class Sample {
     private String id;

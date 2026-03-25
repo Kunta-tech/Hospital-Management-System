@@ -1,6 +1,6 @@
 package com.clinicflow.entity;
-import lambok.Data;
-
+import lombok.Data;
+import java.util.List;
 @Data
 public class ProblemList {
     private List<String> problem;
