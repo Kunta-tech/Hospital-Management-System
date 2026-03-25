@@ -14,6 +14,8 @@ import jakarta.persistence.Entity;
 public class Slot {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
+    @Column(name = "id", nullable = false)
+    private Long id;
     @Column(name = "doctor_id")
     private String doctorId;
     @Column(name = "date", nullable = false, length = 20)
