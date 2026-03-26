@@ -24,5 +24,6 @@ npm install
 
 ### compile without test
 ```
+cd .\clinicflow-backend\
 mvn clean install -DskipTests
 ```
