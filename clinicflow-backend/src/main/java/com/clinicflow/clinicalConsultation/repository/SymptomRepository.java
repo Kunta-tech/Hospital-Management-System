@@ -1,5 +1,5 @@
 package com.clinicflow.clinicalConsultation.repository;
-import com.clinicflow.clinicalConsultation.entity.symptom.Symptom;
+import com.clinicflow.clinicalConsultation.entity.Symptom;
 import org.springframework.data.jpa.repository.JpaRepository;   
 import org.springframework.stereotype.Repository;
 @Repository

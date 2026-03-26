@@ -27,3 +27,9 @@ npm install
 cd .\clinicflow-backend\
 mvn clean install -DskipTests
 ```
+
+### running backen
+```
+cd .\clinicflow-backend\
+mvn spring-boot:run
+```
