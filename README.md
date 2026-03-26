@@ -21,3 +21,8 @@ mvn spring-boot:run -Dspring-boot.run.profiles=mysql
 cd clinicflow-frontend
 npm install
 ```
+
+### compile without test
+```
+mvn clean install -DskipTests
+```
