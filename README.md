@@ -24,5 +24,12 @@ npm install
 
 ### compile without test
 ```
+cd .\clinicflow-backend\
 mvn clean install -DskipTests
+```
+
+### running backen
+```
+cd .\clinicflow-backend\
+mvn spring-boot:run
 ```
